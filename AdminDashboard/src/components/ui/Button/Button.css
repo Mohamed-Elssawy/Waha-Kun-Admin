@@ -1,0 +1,41 @@
+
+.btn {
+    height: 44px;
+    padding: 0 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary {
+    background-color: #176B45;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #125638;
+}
+
+.btn-secondary {
+    background-color: #F3F4F6;
+    color: #176B45;
+}
+
+.btn-secondary:hover {
+    background-color: #E5E7EB;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-full {
+    width: 100%;
+}
